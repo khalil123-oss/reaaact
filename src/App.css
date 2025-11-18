@@ -1,0 +1,26 @@
+.product{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid lightgray;
+}
+.product:hover{
+  box-shadow: 0 0 6px black;
+}
+.info{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 5px;
+}
+.product img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+.prod-grid{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  padding: 10px;
+}
